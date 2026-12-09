@@ -2,17 +2,17 @@
 
 ## Student Information
 
-- Student name:
-- Week:
-- Lab:
-- Date:
+- Student name: Matthew Cires
+- Week: 9
+- Lab: 1
+- Date:12/9/26
 
 ## AI Use
 
 Did you use an AI tool for this lab?
 
-- [ ] Yes
-- [ ] No
+- 
+- [ 1] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
 
@@ -44,7 +44,7 @@ Response:
 
 Describe one concept or programming skill you understand better after completing the lab.
 
-Response:
+Response:After completing this lab, I understand how to use functions and return values better. I learned how to pass information into a function, perform calculations, and return the results to the main program. This helps make my code more organized and easier to understand.
 
 ## Summary
 
